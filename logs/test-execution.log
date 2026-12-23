@@ -1,0 +1,2598 @@
+2026-12-23 02:08:50 ✖ [ERROR] Login form submission failed: locator.waitFor: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\tests\LoginFunc.spec.js:44:5
+2026-12-23 02:09:09 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 02:09:11 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 02:09:16 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 02:14:52 ✖ [ERROR] Login form submission failed: locator.waitFor: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\tests\LoginFunc.spec.js:44:5
+2026-12-23 02:15:00 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 02:15:06 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 02:15:12 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:15:25 ✖ [ERROR] Login form submission failed: locator.waitFor: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\tests\LoginFunc.spec.js:44:5
+2026-12-23 03:15:32 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 03:15:33 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 03:15:34 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:16:42 ✖ [ERROR] Login form submission failed: locator.waitFor: Test ended.
+Call log:
+[2m  - waiting for getByPlaceholder('Username') to be visible[22m
+
+    at LoginPage.fill (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\BasePage.js:178:19)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:51:20
+    at LoginPage.login (C:\Users\praja\OneDrive\Desktop\Playwright_Framework\pages\LoginPage.js:50:7)
+    at C:\Users\praja\OneDrive\Desktop\Playwright_Framework\tests\LoginFunc.spec.js:44:5
+2026-12-23 03:16:44 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 03:16:45 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 03:16:45 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Submitted login form
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:44 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:44 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:45 ℹ [INFO] Submitted the order
+2026-12-23 03:25:45 ℹ [INFO] Submitted the order
+2026-12-23 03:25:45 ℹ [INFO] Submitted the order
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:45 ℹ [INFO] Submitted login form
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:25:45 ℹ [INFO] Submitted login form
+2026-12-23 03:25:45 ℹ [INFO] Submitted login form
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:45 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:25:45 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:45 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:45 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:25:45 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:45 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:45 ℹ [INFO] Submitted the order
+2026-12-23 03:25:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:45 ℹ [INFO] Submitted the order
+2026-12-23 03:25:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:25:46 ℹ [INFO] Submitted the order
+2026-12-23 03:25:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:30 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Submitted login form
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:26:30 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-backpack"]')
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:26:31 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:26:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:32 ℹ [INFO] Submitted login form
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Verified cart contains Sauce Labs Backpack
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:32 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:33 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:33 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:33 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Submitted login form
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:33 ℹ [INFO] Submitted the order
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:33 ℹ [INFO] Submitted the order
+2026-12-23 03:26:33 ℹ [INFO] Submitted the order
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:33 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:33 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:33 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:33 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:33 ℹ [INFO] Submitted the order
+2026-12-23 03:26:33 ℹ [INFO] Clicked on: getByRole('button', { name: /Generate PDF/ })
+2026-12-23 03:26:33 ℹ [INFO] Requested order confirmation PDF download
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:34 ℹ [INFO] Submitted login form
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:34 ℹ [INFO] Submitted login form
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:34 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:34 ℹ [INFO] Submitted login form
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:34 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:34 ℹ [INFO] Submitted login form
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:34 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:34 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:34 ℹ [INFO] Submitted login form
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:34 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:34 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:34 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:34 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:35 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:35 ℹ [INFO] Submitted login form
+2026-12-23 03:26:35 ℹ [INFO] Submitted login form
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:35 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:35 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:35 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:35 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:35 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:35 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Verified checkout validation for missing first name
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:35 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:35 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:35 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:35 ℹ [INFO] Submitted the order
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:35 ℹ [INFO] Submitted the order
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:35 ℹ [INFO] Submitted the order
+2026-12-23 03:26:36 ℹ [INFO] Verified order confirmation page and downloaded PDF
+2026-12-23 03:26:36 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:36 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:36 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:36 ℹ [INFO] Submitted login form
+2026-12-23 03:26:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:36 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted login form
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Verified checkout overview and order total
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:37 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:37 ℹ [INFO] Submitted the order
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted the order
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:37 ℹ [INFO] Submitted the order
+2026-12-23 03:26:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:39 ℹ [INFO] Submitted login form
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:39 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:39 ℹ [INFO] Submitted login form
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:39 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:39 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:39 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:26:39 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:39 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:39 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:39 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:39 ℹ [INFO] Submitted the order
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:39 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:39 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:39 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:39 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:40 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:40 ℹ [INFO] Submitted the order
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:40 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:40 ℹ [INFO] Submitted login form
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:40 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:40 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:26:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:40 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:40 ℹ [INFO] Submitted login form
+2026-12-23 03:26:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:41 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:41 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:41 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:41 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:41 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:41 ℹ [INFO] Submitted the order
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:41 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:41 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:41 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:41 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:41 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('#reset_sidebar_link')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:41 ℹ [INFO] Submitted the order
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-fleece-jacket"]')
+2026-12-23 03:26:41 ℹ [INFO] Added product to cart: Sauce Labs Fleece Jacket
+2026-12-23 03:26:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:41 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:41 ℹ [INFO] Submitted login form
+2026-12-23 03:26:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:41 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:41 ℹ [INFO] Submitted login form
+2026-12-23 03:26:41 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:42 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:42 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:42 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:42 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:42 ℹ [INFO] Submitted the order
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:42 ℹ [INFO] Submitted login form
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:42 ℹ [INFO] Submitted login form
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:42 ℹ [INFO] Submitted login form
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:42 ℹ [INFO] Submitted login form
+2026-12-23 03:26:42 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:26:42 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:42 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:42 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:42 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:42 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:42 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:42 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:42 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:26:42 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:26:42 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:43 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:43 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:43 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-onesie"]')
+2026-12-23 03:26:43 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:43 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:43 ℹ [INFO] Submitted login form
+2026-12-23 03:26:43 ℹ [INFO] Starting inventory page title and product count verification
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:43 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:43 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:43 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:26:43 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:26:43 ℹ [INFO] Removing item from cart: Sauce Labs Onesie
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:43 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:43 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:43 ℹ [INFO] Submitted the order
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:43 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-onesie"]')
+2026-12-23 03:26:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:43 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:43 ℹ [INFO] Submitted login form
+2026-12-23 03:26:43 ℹ [INFO] Starting inventory product elements verification
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:43 ℹ [INFO] Submitted the order
+2026-12-23 03:26:43 ℹ [INFO] Verified names, prices, and images for 6 products
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:43 ℹ [INFO] Verified end-to-end order completion
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:43 ℹ [INFO] Submitted the order
+2026-12-23 03:26:43 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:43 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:26:44 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:26:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:44 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:44 ℹ [INFO] Submitted login form
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:26:44 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:26:44 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:26:44 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:26:44 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:44 ℹ [INFO] Submitted the order
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:26:44 ℹ [INFO] Submitted the order
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:44 ℹ [INFO] Submitted login form
+2026-12-23 03:26:44 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:26:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:45 ℹ [INFO] Submitted login form
+2026-12-23 03:26:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:45 ℹ [INFO] Submitted login form
+2026-12-23 03:26:45 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:26:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:45 ℹ [INFO] Submitted login form
+2026-12-23 03:26:45 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-23 03:26:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:45 ℹ [INFO] Submitted login form
+2026-12-23 03:26:45 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:26:46 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:26:46 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:26:46 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:46 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:46 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:46 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:46 ℹ [INFO] Submitted login form
+2026-12-23 03:26:46 ℹ [INFO] Submitted invalid credentials
+2026-12-23 03:26:46 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:26:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:46 ℹ [INFO] Submitted login form
+2026-12-23 03:26:46 ℹ [INFO] Submitted credentials for user: standard_user
+2026-12-23 03:26:46 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:26:46 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:26:47 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 03:26:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:47 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 03:26:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:47 ℹ [INFO] Submitted login form
+2026-12-23 03:26:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:47 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:26:47 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:47 ℹ [INFO] Submitted login form
+2026-12-23 03:26:47 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:26:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:47 ℹ [INFO] Submitted login form
+2026-12-23 03:26:47 ℹ [INFO] Submitted credentials for Excel scenario: Invalid credentials
+2026-12-23 03:26:47 ℹ [INFO] Verified login error for Invalid credentials: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:47 ℹ [INFO] Submitted login form
+2026-12-23 03:26:47 ℹ [INFO] Submitted credentials for Excel scenario: Locked out login
+2026-12-23 03:26:47 ℹ [INFO] Verified login error for Locked out login: Epic sadface: Sorry, this user has been locked out.
+2026-12-23 03:26:47 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:47 ℹ [INFO] Submitted login form
+2026-12-23 03:26:47 ℹ [INFO] Submitted credentials for Excel scenario: Valid standard login
+2026-12-23 03:26:47 ℹ [INFO] Verified successful login for: Valid standard login
+2026-12-23 03:26:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:48 ℹ [INFO] Submitted login form
+2026-12-23 03:26:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Logout' })
+2026-12-23 03:26:48 ℹ [INFO] Logged out of the application
+2026-12-23 03:26:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-23 03:26:48 ℹ [INFO] Dismissed login error message
+2026-12-23 03:26:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:48 ℹ [INFO] Submitted login form
+2026-12-23 03:26:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:48 ℹ [INFO] Submitted login form
+2026-12-23 03:26:48 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:48 ℹ [INFO] Submitted login form
+2026-12-23 03:26:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:49 ℹ [INFO] Submitted login form
+2026-12-23 03:26:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:49 ℹ [INFO] Submitted login form
+2026-12-23 03:26:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:49 ℹ [INFO] Submitted login form
+2026-12-23 03:26:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:49 ℹ [INFO] Submitted login form
+2026-12-23 03:26:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:49 ℹ [INFO] Submitted login form
+2026-12-23 03:26:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:50 ℹ [INFO] Submitted login form
+2026-12-23 03:26:50 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:26:50 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:50 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:50 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:26:50 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:26:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:50 ℹ [INFO] Submitted login form
+2026-12-23 03:26:55 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:26:55 ℹ [INFO] Submitted login form
+2026-12-23 03:27:08 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:08 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:08 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:08 ℹ [INFO] Submitted login form
+2026-12-23 03:27:08 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:08 ℹ [INFO] Submitted login form
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:08 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:09 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:09 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:09 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:09 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:09 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:09 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:09 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:09 ℹ [INFO] Submitted login form
+2026-12-23 03:27:09 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:10 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:10 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:10 ℹ [INFO] Submitted login form
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:10 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:10 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:10 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:10 ℹ [INFO] Verified cart contains Sauce Labs Backpack
+2026-12-23 03:27:11 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:11 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:11 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:11 ℹ [INFO] Submitted login form
+2026-12-23 03:27:11 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:11 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:11 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:11 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:11 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:11 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:11 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:12 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:12 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:12 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:12 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:12 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:12 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:12 ℹ [INFO] Submitted the order
+2026-12-23 03:27:12 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:12 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:12 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:12 ℹ [INFO] Submitted login form
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:13 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:13 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:13 ℹ [INFO] Submitted login form
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:13 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:13 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:13 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:13 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:13 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:13 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:13 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:13 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:13 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:13 ℹ [INFO] Submitted the order
+2026-12-23 03:27:14 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:14 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:14 ℹ [INFO] Clicked on: getByRole('button', { name: /Generate PDF/ })
+2026-12-23 03:27:14 ℹ [INFO] Requested order confirmation PDF download
+2026-12-23 03:27:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:14 ℹ [INFO] Submitted the order
+2026-12-23 03:27:14 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:15 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:15 ℹ [INFO] Submitted login form
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:15 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:15 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:15 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:15 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:15 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:15 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:15 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:15 ℹ [INFO] Submitted the order
+2026-12-23 03:27:15 ℹ [INFO] Verified order confirmation page and downloaded PDF
+2026-12-23 03:27:16 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:16 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:16 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:16 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:17 ℹ [INFO] Submitted login form
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:17 ℹ [INFO] Submitted login form
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:17 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:17 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:17 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:17 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:17 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:17 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:17 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:17 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:17 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:17 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:17 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:17 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:17 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:18 ℹ [INFO] Submitted login form
+2026-12-23 03:27:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:18 ℹ [INFO] Submitted login form
+2026-12-23 03:27:18 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:18 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:18 ℹ [INFO] Submitted login form
+2026-12-23 03:27:18 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:18 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:19 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:19 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:19 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:19 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:19 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:19 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:19 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:19 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:19 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:19 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:19 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:19 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:19 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:19 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:19 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:20 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:20 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:20 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:20 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:20 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:20 ℹ [INFO] Submitted login form
+2026-12-23 03:27:20 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:20 ℹ [INFO] Submitted login form
+2026-12-23 03:27:20 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:21 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:21 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:21 ℹ [INFO] Submitted login form
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:21 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:21 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:21 ℹ [INFO] Submitted the order
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:27:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:22 ℹ [INFO] Submitted the order
+2026-12-23 03:27:22 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:22 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:22 ℹ [INFO] Submitted login form
+2026-12-23 03:27:22 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:22 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:22 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:22 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:22 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:22 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:22 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:22 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:22 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:22 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:22 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:23 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:23 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:23 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:23 ℹ [INFO] Submitted login form
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:23 ℹ [INFO] Submitted the order
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:23 ℹ [INFO] Submitted login form
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:23 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:23 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:23 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:23 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:23 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:23 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:23 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:23 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:23 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:23 ℹ [INFO] Verified checkout validation for missing first name
+2026-12-23 03:27:23 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:23 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:23 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:23 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:23 ℹ [INFO] Verified checkout overview and order total
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:24 ℹ [INFO] Submitted login form
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:24 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:24 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:24 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:24 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:24 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:24 ℹ [INFO] Submitted login form
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:24 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:24 ℹ [INFO] Submitted login form
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:25 ℹ [INFO] Submitted the order
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:25 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:25 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:25 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:25 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:25 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:25 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:25 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:25 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:25 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:25 ℹ [INFO] Submitted the order
+2026-12-23 03:27:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:25 ℹ [INFO] Submitted the order
+2026-12-23 03:27:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:26 ℹ [INFO] Submitted login form
+2026-12-23 03:27:26 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:26 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:26 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:26 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:26 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:26 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:26 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:26 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:26 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:26 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:26 ℹ [INFO] Submitted login form
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:27 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:27 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:27 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:27 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:27 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:27 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:27 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:27 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:27 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:27 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:27 ℹ [INFO] Submitted login form
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:27 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:27 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:27 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:28 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:28 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:28 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:28 ℹ [INFO] Submitted login form
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:28 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:28 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:28 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:28 ℹ [INFO] Submitted login form
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:28 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:28 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:28 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:28 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:28 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:28 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:28 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:29 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:27:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:29 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:29 ℹ [INFO] Submitted login form
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:29 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:29 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:29 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:29 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:29 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:29 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:29 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:29 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:29 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:30 ℹ [INFO] Submitted login form
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:30 ℹ [INFO] Submitted the order
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:30 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:30 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:30 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:30 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:30 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:30 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:30 ℹ [INFO] Submitted the order
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:31 ℹ [INFO] Submitted login form
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:31 ℹ [INFO] Submitted login form
+2026-12-23 03:27:31 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:27:31 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:31 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:31 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:31 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:31 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:31 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:31 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:31 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:31 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:31 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:32 ℹ [INFO] Submitted login form
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:32 ℹ [INFO] Submitted the order
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:32 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:32 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:32 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:32 ℹ [INFO] Submitted the order
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:32 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:32 ℹ [INFO] Submitted the order
+2026-12-23 03:27:32 ℹ [INFO] Verified end-to-end order completion
+2026-12-23 03:27:33 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:33 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:33 ℹ [INFO] Submitted login form
+2026-12-23 03:27:33 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:27:33 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:27:33 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:33 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:33 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:33 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:33 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:33 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:33 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:34 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:34 ℹ [INFO] Submitted login form
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:34 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:34 ℹ [INFO] Submitted login form
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:34 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:34 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:34 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:34 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:34 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-onesie"]')
+2026-12-23 03:27:34 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:34 ℹ [INFO] Submitted the order
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:34 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:34 ℹ [INFO] Removing item from cart: Sauce Labs Onesie
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-onesie"]')
+2026-12-23 03:27:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:34 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:34 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:34 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:35 ℹ [INFO] Submitted the order
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: locator('#reset_sidebar_link')
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-fleece-jacket"]')
+2026-12-23 03:27:35 ℹ [INFO] Added product to cart: Sauce Labs Fleece Jacket
+2026-12-23 03:27:35 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:35 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:35 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:35 ℹ [INFO] Submitted login form
+2026-12-23 03:27:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:35 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:35 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:35 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:35 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:35 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:36 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:36 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:36 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:36 ℹ [INFO] Submitted the order
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:36 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:36 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:36 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:36 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:36 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:36 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:36 ℹ [INFO] Submitted the order
+2026-12-23 03:27:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:27:37 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:27:37 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:27:37 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:27:37 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:27:37 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:27:37 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:27:37 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:27:37 ℹ [INFO] Submitted the order
+2026-12-23 03:27:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:37 ℹ [INFO] Submitted login form
+2026-12-23 03:27:37 ℹ [INFO] Starting inventory page title and product count verification
+2026-12-23 03:27:37 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-23 03:27:38 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:38 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:39 ℹ [INFO] Submitted login form
+2026-12-23 03:27:39 ℹ [INFO] Starting inventory product elements verification
+2026-12-23 03:27:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:39 ℹ [INFO] Submitted login form
+2026-12-23 03:27:39 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:27:39 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:27:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:42 ℹ [INFO] Submitted login form
+2026-12-23 03:27:42 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:27:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:43 ℹ [INFO] Submitted login form
+2026-12-23 03:27:43 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-23 03:27:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:45 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:45 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:45 ℹ [INFO] Submitted login form
+2026-12-23 03:27:45 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:27:45 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:46 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:46 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:46 ℹ [INFO] Submitted login form
+2026-12-23 03:27:46 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:46 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:47 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:47 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:48 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:48 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:49 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:49 ℹ [INFO] Submitted login form
+2026-12-23 03:27:49 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:27:49 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:49 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 03:27:49 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:50 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:50 ℹ [INFO] Submitted login form
+2026-12-23 03:27:50 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:27:50 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:51 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:51 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:51 ℹ [INFO] Submitted login form
+2026-12-23 03:27:51 ℹ [INFO] Submitted credentials for Excel scenario: Valid standard login
+2026-12-23 03:27:51 ℹ [INFO] Verified successful login for: Valid standard login
+2026-12-23 03:27:51 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:51 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:52 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:52 ℹ [INFO] Submitted login form
+2026-12-23 03:27:52 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 03:27:52 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:52 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:52 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:52 ℹ [INFO] Submitted login form
+2026-12-23 03:27:52 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:27:52 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:52 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:52 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:27:53 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:27:53 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:27:53 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:27:53 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:53 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:27:53 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:53 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:53 ℹ [INFO] Submitted login form
+2026-12-23 03:27:53 ℹ [INFO] Submitted credentials for Excel scenario: Locked out login
+2026-12-23 03:27:53 ℹ [INFO] Verified login error for Locked out login: Epic sadface: Sorry, this user has been locked out.
+2026-12-23 03:27:53 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:53 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:27:53 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:54 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:54 ℹ [INFO] Submitted login form
+2026-12-23 03:27:54 ℹ [INFO] Submitted invalid credentials
+2026-12-23 03:27:54 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:27:54 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:54 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:54 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:54 ℹ [INFO] Submitted login form
+2026-12-23 03:27:54 ℹ [INFO] Submitted credentials for Excel scenario: Invalid credentials
+2026-12-23 03:27:54 ℹ [INFO] Verified login error for Invalid credentials: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:27:54 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:54 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:55 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:55 ℹ [INFO] Submitted login form
+2026-12-23 03:27:55 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:27:55 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:55 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:55 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:55 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:27:55 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:27:55 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:56 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:56 ℹ [INFO] Submitted login form
+2026-12-23 03:27:56 ℹ [INFO] Submitted credentials for user: standard_user
+2026-12-23 03:27:56 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:56 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:27:56 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:56 ℹ [INFO] Submitted login form
+2026-12-23 03:27:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:56 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:57 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:57 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:57 ℹ [INFO] Submitted login form
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:57 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:57 ℹ [INFO] Submitted login form
+2026-12-23 03:27:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:57 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:57 ℹ [INFO] Submitted login form
+2026-12-23 03:27:57 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:27:58 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:27:58 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:27:58 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:27:58 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-23 03:27:58 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:58 ℹ [INFO] Submitted login form
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Logout' })
+2026-12-23 03:27:58 ℹ [INFO] Logged out of the application
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:58 ℹ [INFO] Submitted login form
+2026-12-23 03:27:58 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-backpack"]')
+2026-12-23 03:27:59 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-23 03:27:59 ℹ [INFO] Dismissed login error message
+2026-12-23 03:27:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:27:59 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:27:59 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:27:59 ℹ [INFO] Submitted login form
+2026-12-23 03:27:59 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:00 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:00 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:00 ℹ [INFO] Submitted login form
+2026-12-23 03:28:00 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:01 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:01 ℹ [INFO] Submitted login form
+2026-12-23 03:28:01 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:01 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:01 ℹ [INFO] Submitted login form
+2026-12-23 03:28:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:02 ℹ [INFO] Submitted login form
+2026-12-23 03:28:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:02 ℹ [INFO] Submitted login form
+2026-12-23 03:28:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:02 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:02 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:02 ℹ [INFO] Submitted login form
+2026-12-23 03:28:03 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:03 ℹ [INFO] Submitted login form
+2026-12-23 03:28:06 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:06 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:06 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:06 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:06 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:06 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:06 ℹ [INFO] Submitted login form
+2026-12-23 03:28:06 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:06 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:06 ℹ [INFO] Submitted login form
+2026-12-23 03:28:06 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:07 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:07 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:07 ℹ [INFO] Submitted login form
+2026-12-23 03:28:07 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:07 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:07 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:08 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:08 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:08 ℹ [INFO] Removing item from cart: Sauce Labs Backpack
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:28:08 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:08 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:08 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:28:09 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-backpack"]')
+2026-12-23 03:28:09 ℹ [INFO] Clicked on: getByRole('button', { name: 'Continue Shopping' })
+2026-12-23 03:28:09 ℹ [INFO] Returned to inventory from the cart
+2026-12-23 03:28:09 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:09 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:09 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:09 ℹ [INFO] Submitted login form
+2026-12-23 03:28:10 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:10 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:10 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:10 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:10 ℹ [INFO] Submitted login form
+2026-12-23 03:28:10 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:10 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:10 ℹ [INFO] Submitted login form
+2026-12-23 03:28:10 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:10 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:10 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:10 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:11 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:11 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:11 ℹ [INFO] Submitted login form
+2026-12-23 03:28:11 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:11 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:11 ℹ [INFO] Submitted login form
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:11 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:11 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:11 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:12 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:12 ℹ [INFO] Verified cart contains Sauce Labs Backpack
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:12 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:12 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:12 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:12 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:12 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:12 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:12 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:13 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:13 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:13 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:13 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:13 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:13 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:13 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:13 ℹ [INFO] Submitted login form
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:13 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:13 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:13 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:13 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:14 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted login form
+2026-12-23 03:28:14 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:14 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:14 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:14 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted login form
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:14 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted login form
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted login form
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted the order
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted the order
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:14 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:14 ℹ [INFO] Submitted the order
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:14 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:14 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:14 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:15 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: getByRole('button', { name: /Generate PDF/ })
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:15 ℹ [INFO] Requested order confirmation PDF download
+2026-12-23 03:28:15 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:15 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:15 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:15 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:15 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:15 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:15 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:15 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:15 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:15 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:15 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:15 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:16 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:16 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:16 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:16 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:16 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:16 ℹ [INFO] Submitted login form
+2026-12-23 03:28:16 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:16 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:16 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:16 ℹ [INFO] Submitted login form
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:16 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:16 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:16 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:16 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:17 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:17 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:17 ℹ [INFO] Verified order confirmation page and downloaded PDF
+2026-12-23 03:28:17 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:17 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:17 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:17 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:17 ℹ [INFO] Submitted the order
+2026-12-23 03:28:17 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:17 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:17 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:17 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:17 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:18 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:18 ℹ [INFO] Submitted login form
+2026-12-23 03:28:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:18 ℹ [INFO] Submitted login form
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:18 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:18 ℹ [INFO] Submitted login form
+2026-12-23 03:28:18 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:18 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:18 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:19 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:19 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:19 ℹ [INFO] Submitted login form
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:19 ℹ [INFO] Submitted login form
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:19 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:19 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:19 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:19 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:19 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:19 ℹ [INFO] Submitted login form
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:19 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:19 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:19 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:20 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:20 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:20 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:20 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:20 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:20 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:20 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:20 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:20 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:20 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:20 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:20 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:21 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:21 ℹ [INFO] Submitted login form
+2026-12-23 03:28:21 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:21 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:21 ℹ [INFO] Submitted login form
+2026-12-23 03:28:21 ℹ [INFO] Verified checkout validation for missing first name
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:21 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:21 ℹ [INFO] Submitted the order
+2026-12-23 03:28:21 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:21 ℹ [INFO] Submitted the order
+2026-12-23 03:28:21 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:21 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:22 ℹ [INFO] Submitted the order
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:22 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:22 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:22 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:28:22 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:22 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:22 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:22 ℹ [INFO] Verified checkout overview and order total
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:22 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:22 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:22 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:22 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:23 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:23 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:23 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:23 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:23 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:23 ℹ [INFO] Submitted the order
+2026-12-23 03:28:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:23 ℹ [INFO] Submitted login form
+2026-12-23 03:28:23 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:23 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:23 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:23 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:23 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:23 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:24 ℹ [INFO] Submitted login form
+2026-12-23 03:28:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:24 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:24 ℹ [INFO] Submitted login form
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:24 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:24 ℹ [INFO] Submitted login form
+2026-12-23 03:28:24 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:24 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:24 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:24 ℹ [INFO] Submitted login form
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:24 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:24 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:24 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:25 ℹ [INFO] Submitted the order
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:25 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:25 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:25 ℹ [INFO] Submitted the order
+2026-12-23 03:28:25 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:25 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:25 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:25 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:25 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:25 ℹ [INFO] Submitted login form
+2026-12-23 03:28:25 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:26 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:26 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:26 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:26 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:26 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:26 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:26 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:26 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:26 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:26 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:26 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:26 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:27 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:27 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:27 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:27 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:27 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:27 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:27 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: locator('//button[@data-test=\'cancel\']')
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:27 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:27 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:27 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:27 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:27 ℹ [INFO] Submitted login form
+2026-12-23 03:28:28 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:28 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:28 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:28 ℹ [INFO] Submitted login form
+2026-12-23 03:28:28 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:28 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:28 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:28 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:28 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:28 ℹ [INFO] Submitted login form
+2026-12-23 03:28:28 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:28 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:29 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:29 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:29 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:29 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:29 ℹ [INFO] Submitted login form
+2026-12-23 03:28:29 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:29 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:29 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:28:29 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:29 ℹ [INFO] Submitted login form
+2026-12-23 03:28:29 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:29 ℹ [INFO] Submitted the order
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:29 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:29 ℹ [INFO] Submitted login form
+2026-12-23 03:28:29 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:29 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:30 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:30 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:28:30 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:30 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:30 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:30 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:30 ℹ [INFO] Submitted login form
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:30 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:30 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:30 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:30 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:30 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:30 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:30 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:31 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:31 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:31 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:31 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:31 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:31 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-onesie"]')
+2026-12-23 03:28:31 ℹ [INFO] Added product to cart: Sauce Labs Onesie
+2026-12-23 03:28:31 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:31 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:31 ℹ [INFO] Submitted the order
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:31 ℹ [INFO] Submitted the order
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:31 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:31 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:31 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:31 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:31 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:31 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:31 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:31 ℹ [INFO] Removing item from cart: Sauce Labs Onesie
+2026-12-23 03:28:31 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:31 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:32 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:32 ℹ [INFO] Submitted login form
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('[data-test="remove-sauce-labs-onesie"]')
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:32 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:32 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:32 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('#reset_sidebar_link')
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:32 ℹ [INFO] Submitted the order
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:32 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:32 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:32 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-fleece-jacket"]')
+2026-12-23 03:28:32 ℹ [INFO] Added product to cart: Sauce Labs Fleece Jacket
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:33 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-backpack"]')
+2026-12-23 03:28:33 ℹ [INFO] Added product to cart: Sauce Labs Backpack
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:33 ℹ [INFO] Submitted the order
+2026-12-23 03:28:33 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:33 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:33 ℹ [INFO] Submitted the order
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:33 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:33 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:33 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:33 ℹ [INFO] Verified end-to-end order completion
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:33 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:33 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:28:33 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:33 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:34 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:34 ℹ [INFO] Submitted the order
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:34 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:34 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:34 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:34 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:34 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:35 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:35 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:35 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:35 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:35 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:35 ℹ [INFO] Submitted login form
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:35 ℹ [INFO] Submitted login form
+2026-12-23 03:28:35 ℹ [INFO] Starting inventory product elements verification
+2026-12-23 03:28:35 ℹ [INFO] Verified names, prices, and images for 0 products
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:35 ℹ [INFO] Submitted the order
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:35 ℹ [INFO] Submitted login form
+2026-12-23 03:28:35 ℹ [INFO] Starting inventory page title and product count verification
+2026-12-23 03:28:35 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:35 ℹ [INFO] Submitted the order
+2026-12-23 03:28:36 ℹ [INFO] Selected option "lohi" in: locator('[data-test="product-sort-container"]')
+2026-12-23 03:28:36 ℹ [INFO] Sorted inventory using option: lohi
+2026-12-23 03:28:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Back Home' })
+2026-12-23 03:28:36 ℹ [INFO] Verified inventory title "Products" and product count 6
+2026-12-23 03:28:36 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:36 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:36 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:36 ℹ [INFO] Submitted login form
+2026-12-23 03:28:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:37 ℹ [INFO] Clicked on: locator('[data-test="add-to-cart-sauce-labs-bike-light"]')
+2026-12-23 03:28:37 ℹ [INFO] Added product to cart: Sauce Labs Bike Light
+2026-12-23 03:28:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:37 ℹ [INFO] Clicked on: locator('//a[@class=\'shopping_cart_link\']')
+2026-12-23 03:28:37 ℹ [INFO] Opened the shopping cart
+2026-12-23 03:28:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:37 ℹ [INFO] Submitted login form
+2026-12-23 03:28:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:37 ℹ [INFO] Verified expected login error for lockedOut
+2026-12-23 03:28:37 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:37 ℹ [INFO] Starting Excel login scenario: Valid standard login
+2026-12-23 03:28:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:37 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:37 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:37 ℹ [INFO] Submitted login form
+2026-12-23 03:28:37 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:28:38 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:38 ℹ [INFO] Submitted login form
+2026-12-23 03:28:38 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:28:38 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:38 ℹ [INFO] Clicked on: getByRole('button', { name: 'Checkout' })
+2026-12-23 03:28:38 ℹ [INFO] Started checkout from the cart
+2026-12-23 03:28:38 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:28:38 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:38 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:38 ℹ [INFO] Starting Excel login scenario: Locked out login
+2026-12-23 03:28:38 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:38 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:38 ℹ [INFO] Submitted login form
+2026-12-23 03:28:38 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:28:38 ℹ [INFO] Filled field: getByPlaceholder('First Name')
+2026-12-23 03:28:38 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:38 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:38 ℹ [INFO] Filled field: getByPlaceholder('Last Name')
+2026-12-23 03:28:39 ℹ [INFO] Filled field: getByPlaceholder('Zip/Postal Code')
+2026-12-23 03:28:39 ℹ [INFO] Entered customer information for checkout
+2026-12-23 03:28:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:39 ℹ [INFO] Submitted login form
+2026-12-23 03:28:39 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:28:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:39 ℹ [INFO] Submitted login form
+2026-12-23 03:28:39 ℹ [INFO] Submitted credentials for Excel scenario: Valid standard login
+2026-12-23 03:28:39 ℹ [INFO] Verified successful login for: Valid standard login
+2026-12-23 03:28:39 ℹ [INFO] Clicked on: locator('[data-test="continue"]')
+2026-12-23 03:28:39 ℹ [INFO] Continued to checkout overview
+2026-12-23 03:28:39 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:28:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:39 ℹ [INFO] Starting Excel login scenario: Invalid credentials
+2026-12-23 03:28:39 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:28:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:39 ℹ [INFO] Opened login page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:28:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:39 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:39 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:39 ℹ [INFO] Submitted login form
+2026-12-23 03:28:39 ℹ [INFO] Submitted credentials for Excel scenario: Locked out login
+2026-12-23 03:28:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:39 ℹ [INFO] Verified login error for Locked out login: Epic sadface: Sorry, this user has been locked out.
+2026-12-23 03:28:39 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:40 ℹ [INFO] Opened login page: https://www.saucedemo.com/
+2026-12-23 03:28:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Finish' })
+2026-12-23 03:28:40 ℹ [INFO] Submitted the order
+2026-12-23 03:28:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:40 ℹ [INFO] Submitted login form
+2026-12-23 03:28:40 ℹ [INFO] Submitted invalid credentials
+2026-12-23 03:28:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:40 ℹ [INFO] Submitted login form
+2026-12-23 03:28:40 ℹ [INFO] Submitted credentials for user: standard_user
+2026-12-23 03:28:40 ℹ [INFO] Verified successful navigation to inventory page: https://www.saucedemo.com/inventory.html
+2026-12-23 03:28:40 ℹ [INFO] Verified error message: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:28:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:40 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:40 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:40 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:40 ℹ [INFO] Submitted login form
+2026-12-23 03:28:40 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:41 ℹ [INFO] Submitted login form
+2026-12-23 03:28:41 ℹ [INFO] Submitted credentials for Excel scenario: Invalid credentials
+2026-12-23 03:28:41 ℹ [INFO] Verified login error for Invalid credentials: Epic sadface: Username and password do not match any user in this service
+2026-12-23 03:28:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:41 ℹ [INFO] Submitted login form
+2026-12-23 03:28:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:41 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:41 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:41 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:41 ℹ [INFO] Submitted login form
+2026-12-23 03:28:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: locator('#react-burger-menu-btn')
+2026-12-23 03:28:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:42 ℹ [INFO] Submitted login form
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: locator('//button[@class=\'error-button\']')
+2026-12-23 03:28:42 ℹ [INFO] Dismissed login error message
+2026-12-23 03:28:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:42 ℹ [INFO] Submitted login form
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:42 ℹ [INFO] Submitted login form
+2026-12-23 03:28:42 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:42 ℹ [INFO] Submitted login form
+2026-12-23 03:28:42 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:42 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:43 ℹ [INFO] Submitted login form
+2026-12-23 03:28:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:43 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:43 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:43 ℹ [INFO] Submitted login form
+2026-12-23 03:28:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:43 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:44 ℹ [INFO] Submitted login form
+2026-12-23 03:28:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:44 ℹ [INFO] Submitted login form
+2026-12-23 03:28:44 ℹ [INFO] Filled field: getByPlaceholder('Username')
+2026-12-23 03:28:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:44 ℹ [INFO] Filled field: locator('#password')
+2026-12-23 03:28:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:44 ℹ [INFO] Submitted login form
+2026-12-23 03:28:44 ℹ [INFO] Clicked on: getByRole('button', { name: 'Login' })
+2026-12-23 03:28:44 ℹ [INFO] Submitted login form

@@ -1,0 +1,11 @@
+{
+    "name": "staging",
+    "baseUrl": "https://testautomationpractice.blogspot.com/",
+    "credentials":{
+            "users": { "standard": "standard_user", "lockedOut": "locked_out_user" },
+            "password": "secret_sauce"
+        
+        }
+
+
+}
